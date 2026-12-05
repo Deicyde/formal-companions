@@ -32,6 +32,342 @@
       "repository": "https://github.com/mathlib-initiative/navier-stokes-companion",
       "commit": "7808dd8cd4de9c77e2030b3a498dd0a93435b749",
       "path": "."
+    },
+    {
+      "slug": "gdm-0802-2211",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/0802.2211"
+    },
+    {
+      "slug": "gdm-0805-3795",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/0805.3795"
+    },
+    {
+      "slug": "gdm-0902-3485",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/0902.3485"
+    },
+    {
+      "slug": "gdm-0910-1623",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/0910.1623"
+    },
+    {
+      "slug": "gdm-1001-0920",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1001.0920"
+    },
+    {
+      "slug": "gdm-1009-2384",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1009.2384"
+    },
+    {
+      "slug": "gdm-1107-1915",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1107.1915"
+    },
+    {
+      "slug": "gdm-1109-0217",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1109.0217"
+    },
+    {
+      "slug": "gdm-1201-5490",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1201.5490"
+    },
+    {
+      "slug": "gdm-1203-2503",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1203.2503"
+    },
+    {
+      "slug": "gdm-1308-3427",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1308.3427"
+    },
+    {
+      "slug": "gdm-1309-2191",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1309.2191"
+    },
+    {
+      "slug": "gdm-1409-5920",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1409.5920"
+    },
+    {
+      "slug": "gdm-1410-0742",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1410.0742"
+    },
+    {
+      "slug": "gdm-1503-04209",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1503.04209"
+    },
+    {
+      "slug": "gdm-1506-04502",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1506.04502"
+    },
+    {
+      "slug": "gdm-1603-03138",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1603.03138"
+    },
+    {
+      "slug": "gdm-1608-08813",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1608.08813"
+    },
+    {
+      "slug": "gdm-1701-01282",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1701.01282"
+    },
+    {
+      "slug": "gdm-1710-09277",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1710.09277"
+    },
+    {
+      "slug": "gdm-1807-02533",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1807.02533"
+    },
+    {
+      "slug": "gdm-1808-03157",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1808.03157"
+    },
+    {
+      "slug": "gdm-1908-08741",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1908.08741"
+    },
+    {
+      "slug": "gdm-1910-08180",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/1910.08180"
+    },
+    {
+      "slug": "gdm-2010-00867",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2010.00867"
+    },
+    {
+      "slug": "gdm-2011-09985",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2011.09985"
+    },
+    {
+      "slug": "gdm-2101-11957",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2101.11957"
+    },
+    {
+      "slug": "gdm-2103-00698",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2103.00698"
+    },
+    {
+      "slug": "gdm-2104-12364",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2104.12364"
+    },
+    {
+      "slug": "gdm-2106-11577",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2106.11577"
+    },
+    {
+      "slug": "gdm-2107-11708",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2107.11708"
+    },
+    {
+      "slug": "gdm-2204-10968",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2204.10968"
+    },
+    {
+      "slug": "gdm-2204-11187",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2204.11187"
+    },
+    {
+      "slug": "gdm-2208-06687",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2208.06687"
+    },
+    {
+      "slug": "gdm-2210-12547",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2210.12547"
+    },
+    {
+      "slug": "gdm-2210-16716",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2210.16716"
+    },
+    {
+      "slug": "gdm-2211-14080",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2211.14080"
+    },
+    {
+      "slug": "gdm-2302-06640",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2302.06640"
+    },
+    {
+      "slug": "gdm-2302-06722",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2302.06722"
+    },
+    {
+      "slug": "gdm-2307-01132",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2307.01132"
+    },
+    {
+      "slug": "gdm-2307-13478",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2307.13478"
+    },
+    {
+      "slug": "gdm-2309-10721",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2309.10721"
+    },
+    {
+      "slug": "gdm-2401-02507",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2401.02507"
+    },
+    {
+      "slug": "gdm-2405-05845",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2405.05845"
+    },
+    {
+      "slug": "gdm-2407-07642",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2407.07642"
+    },
+    {
+      "slug": "gdm-2408-04406",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2408.04406"
+    },
+    {
+      "slug": "gdm-2410-15201",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2410.15201"
+    },
+    {
+      "slug": "gdm-2507-17272",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2507.17272"
+    },
+    {
+      "slug": "gdm-2508-15907",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2508.15907"
+    },
+    {
+      "slug": "gdm-2509-14091",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2509.14091"
+    },
+    {
+      "slug": "gdm-2510-13021",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2510.13021"
+    },
+    {
+      "slug": "gdm-2602-06662",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2602.06662"
+    },
+    {
+      "slug": "gdm-2602-17123",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2602.17123"
+    },
+    {
+      "slug": "gdm-2606-05977",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2606.05977"
+    },
+    {
+      "slug": "gdm-2609-29597",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2609.29597"
+    },
+    {
+      "slug": "gdm-2610-27795",
+      "repository": "https://github.com/Deicyde/gdm-formal-papers-companion",
+      "commit": "7121f921980ee74a22c94b2f4e2bb9d452f697aa",
+      "path": "papers/2610.27795"
     }
   ]
 }

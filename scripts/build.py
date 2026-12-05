@@ -265,9 +265,11 @@ def catalog(rows: list[dict], registry: dict) -> str:
   <header>
     <h1>Formal companions</h1>
     <p>Each companion lays a mathematical text's PDF beside a Lean formalization of it: every numbered
-       statement and display is boxed on the page and linked to the declarations that state it, with a
-       verdict on whether they say what the text says.</p>
-    <p><strong>Unreviewed machine audits.</strong> AI agents produced the links and verdicts; no
+       statement and display is boxed on the page and linked to the declarations that state it. Each
+       also gives a verdict on whether they say what the text says, except the Google DeepMind papers,
+       which link only what GDM's own files claim.</p>
+    <p><strong>Unreviewed.</strong> AI agents produced the links and verdicts, except in the Google
+       DeepMind papers, whose links are read from GDM's docstrings, module docs and README. No
        mathematician has checked them unless a companion says so.</p>
   </header>
   <section class="grid">{"".join(cards)}
