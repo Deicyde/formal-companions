@@ -25,7 +25,7 @@ names a companion's repository, a full commit and the folder that holds its `pdf
 | [diophantine-z-q](https://github.com/Deicyde/diophantine-z-q) `docs/companion/manuscript/` | E. Glazer, *ℤ is Diophantine in ℚ* (manuscript at 97cec7f) | Deicyde/diophantine-z-q, nasqret/z-in-q-lean |
 | [navier-stokes-companion](https://github.com/mathlib-initiative/navier-stokes-companion) | OpenAI, *Finite time blowup for Navier–Stokes* | openai/NavierStokesAndEuler |
 | [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `papers/<arXiv id>/` | 56 arXiv papers formalized by Google DeepMind, one entry each | google-deepmind/formal-papers-<period> |
-| [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `paperlib/<arXiv id>/` | 286 arXiv papers that Google DeepMind's PaperLib cites, boxed at the parts GDM names | google-deepmind/formal-papers |
+| [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `paperlib/<arXiv id>/` | 265 arXiv papers that Google DeepMind's PaperLib cites, boxed at the parts GDM names | google-deepmind/formal-papers |
 
 ## How the site is built
 
