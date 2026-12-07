@@ -8,8 +8,9 @@ the Google DeepMind papers, which link only what GDM's own files claim.
 Read them at <https://deicyde.github.io/formal-companions/>.
 
 **Unreviewed.** AI agents produced the links and verdicts, except in the Google DeepMind papers,
-whose links are read from GDM's docstrings, module docs, README and Literature Links annotations.
-No mathematician has checked them unless a companion says so.
+whose links are read from GDM's docstrings, module docs, README and Literature Links annotations. In the
+papers PaperLib cites, AI agents also checked each box against GDM's text and the Lean, and left out those
+that failed. No mathematician has checked them unless a companion says so.
 
 ## What is here
 
@@ -25,7 +26,7 @@ names a companion's repository, a full commit and the folder that holds its `pdf
 | [diophantine-z-q](https://github.com/Deicyde/diophantine-z-q) `docs/companion/manuscript/` | E. Glazer, *ℤ is Diophantine in ℚ* (manuscript at 97cec7f) | Deicyde/diophantine-z-q, nasqret/z-in-q-lean |
 | [navier-stokes-companion](https://github.com/mathlib-initiative/navier-stokes-companion) | OpenAI, *Finite time blowup for Navier–Stokes* | openai/NavierStokesAndEuler |
 | [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `papers/<arXiv id>/` | 56 arXiv papers formalized by Google DeepMind, one entry each | google-deepmind/formal-papers-<period> |
-| [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `paperlib/<arXiv id>/` | 265 arXiv papers that Google DeepMind's PaperLib cites, boxed at the parts GDM names | google-deepmind/formal-papers |
+| [gdm-formal-papers-companion](https://github.com/Deicyde/gdm-formal-papers-companion) `paperlib/<arXiv id>/` | 236 arXiv papers that Google DeepMind's PaperLib cites, boxed at the parts GDM names | google-deepmind/formal-papers |
 
 ## How the site is built
 

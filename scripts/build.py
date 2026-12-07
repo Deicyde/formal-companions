@@ -269,8 +269,10 @@ def catalog(rows: list[dict], registry: dict) -> str:
        also gives a verdict on whether they say what the text says, except the Google DeepMind papers,
        which link only what GDM's own files claim.</p>
     <p><strong>Unreviewed.</strong> AI agents produced the links and verdicts, except in the Google
-       DeepMind papers, whose links are read from GDM's docstrings, module docs and README. No
-       mathematician has checked them unless a companion says so.</p>
+       DeepMind papers, whose links are read from GDM's docstrings, module docs, README and Literature
+       Links annotations. In the papers PaperLib cites, AI agents also checked each box against GDM's
+       text and the Lean, and left out those that failed. No mathematician has checked
+       them unless a companion says so.</p>
   </header>
   <section class="grid">{"".join(cards)}
   </section>
